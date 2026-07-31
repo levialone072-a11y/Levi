@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Production builds
+client/dist/
+
+# Environment & local secrets
+.env
+.env.local
+
+# Database files
+server/data/*.sqlite
+server/data/*.sqlite-journal
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS Files
+.DS_Store
+Thumbs.db
